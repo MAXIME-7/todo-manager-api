@@ -1,0 +1,27 @@
+### register a new user
+POST http://localhost:3000/auth/register
+Content-Type: application/json
+
+{
+  "name": "jane doe",
+  "email": "jane@example.com",
+  "password": "password123"
+}
+
+### register a new user
+POST http://localhost:3000/auth/register
+Content-Type: application/json
+
+{
+  "name": "john doe",
+  "email": "john@example.com",
+  "password": "password123"
+}
+###
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+  "email": "jane@example.com",
+  "password": "password123"
+}

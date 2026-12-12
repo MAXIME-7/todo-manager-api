@@ -1,0 +1,54 @@
+POST http://localhost:3000/tasks
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJqYW5lQGV4YW1wbGUuY29tIiwiaWF0IjoxNzk3MDg5OTE4LCJleHAiOjE3OTcwOTM1MTh9.7Y16CuuTLrszZMQX5aIiLliOhivrB3jTnP3llX2NUgk
+
+{
+  "description": "New Task"
+}
+
+
+###
+POST http://localhost:3000/tasks
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJqYW5lQGV4YW1wbGUuY29tIiwiaWF0IjoxNzk3MTE3Mzg2LCJleHAiOjE3OTcxMjA5ODZ9.gehUK8QovQmY1cwmY7YHd1youHWhydLalvAQtpIPgBc
+
+{
+  "title": "Learn PostgreSQL",
+  "description": "This is another task to be added."
+}
+
+###
+PUT http://localhost:3000/tasks/5
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJqYW5lQGV4YW1wbGUuY29tIiwiaWF0IjoxNzk3MDg5OTE4LCJleHAiOjE3OTcwOTM1MTh9.7Y16CuuTLrszZMQX5aIiLliOhivrB3jTnP3llX2NUgk
+
+{
+  "title": "Learn MongoDB"
+}
+
+
+###
+GET http://localhost:3000/tasks
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJqYW5lQGV4YW1wbGUuY29tIiwiaWF0IjoxNzk3MTE3Mzg2LCJleHAiOjE3OTcxMjA5ODZ9.gehUK8QovQmY1cwmY7YHd1youHWhydLalvAQtpIPgBc
+    
+
+###
+DELETE http://localhost:3000/tasks/8
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJqYW5lQGV4YW1wbGUuY29tIiwiaWF0IjoxNzk3MDg5OTE4LCJleHAiOjE3OTcwOTM1MTh9.7Y16CuuTLrszZMQX5aIiLliOhivrB3jTnP3llX2NUgk
+    
+
+###
+GET http://localhost:3000/tasks/1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJqYW5lQGV4YW1wbGUuY29tIiwiaWF0IjoxNzk3MTA5MTA5LCJleHAiOjE3OTcxMTI3MDl9.kBpp0HXGmMEpOmztsSDL23WP_0jX4hn0l-ksz4GKmE4
+
+    
+###
+PUT http://localhost:3000/tasks/1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJqYW5lQGV4YW1wbGUuY29tIiwiaWF0IjoxNzk3MTA5MTA5LCJleHAiOjE3OTcxMTI3MDl9.kBpp0HXGmMEpOmztsSDL23WP_0jX4hn0l-ksz4GKmE4
+
+{
+  "title": "Learn PostgreSQL",
+  "description": "Update the task description.",
+  "status": "IN_PROGRESS"
+}
